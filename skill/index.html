@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teach Claude once with a skill | Chhoti&#x27;s Free AI Lab</title><meta name="description" content="What a Claude skill is, how to write your first SKILL.md, and a starter skill you can copy.">
+<meta property="og:title" content="Teach Claude once with a skill | Chhoti&#x27;s Free AI Lab"><meta property="og:description" content="What a Claude skill is, how to write your first SKILL.md, and a starter skill you can copy."><meta property="og:type" content="article"><meta property="og:url" content="https://divy1454.github.io/chhoti-ai-lab/skill/"><meta property="og:image" content="https://divy1454.github.io/chhoti-ai-lab/assets/reel-skill.jpg">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="preload" href="../assets/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../assets/style.css">
+</head><body><div class="wrap">
+<div class="top"><a class="bug" href="../">CHHOTI'S <b>FREE AI LAB</b></a><a class="handle" href="https://www.instagram.com/the.kyuniverse/">@the.kyuniverse</a></div>
+<section class="card"><div class="hero two"><div><span class="chip">YOU COMMENTED SKILL</span><h1>Teach Claude once with a skill</h1><p class="lead">A skill is a folder with one file, <code>SKILL.md</code>. You write your steps once, in plain words, and Claude follows them whenever that task comes up.</p><p class="checked">Checked on 14 Dec 2026</p></div>
+<img class="reel" src="../assets/reel-skill.jpg" width="540" height="960" alt="A frame from the reel: Chhoti at her desk with Lappy, her laptop."></div></section>
+<h2 class="sec">How a skill works</h2><div class="tiles"><div class="tile"><b>1 folder</b><span>named after the task</span></div><div class="tile"><b>1 file</b><span>SKILL.md</span></div><div class="tile"><b>Name + description</b><span>always loaded</span></div><div class="tile"><b>The rest</b><span>loads when needed</span></div></div>
+<section class="card"><h2>What you need</h2><ul class="plain"><li>Claude with skills available: Claude Code, or the Claude app on a plan that includes skills.</li><li>One task you keep explaining again and again.</li><li>About 15 minutes.</li></ul></section>
+<h2 class="sec">The steps</h2><ol class="steps"><li><h3>Pick one small task</h3><p>Choose something you repeat and always explain the same way: tidying notes, writing a weekly update, checking a script against your rules. One skill, one job.</p></li><li><h3>Make the folder</h3><p>Name it after the task, in lowercase with hyphens. For the starter below:</p><div class="code"><button class="copy" type="button">Copy</button><pre><code>tidy-notes/
+  SKILL.md</code></pre></div></li><li><h3>Write SKILL.md</h3><p>The top part between the <code>---</code> lines holds the <b>name</b> and the <b>description</b>. Everything under it is your instructions.</p><div class="code"><button class="copy" type="button">Copy</button><pre><code>---
+name: tidy-notes
+description: Turns messy notes (meeting notes, voice-note transcripts, brain dumps) into a clean summary with decisions and action items. Use when the user pastes rough notes and asks to tidy, summarize or organize them.
+---
+
+# Tidy notes
+
+Turn rough notes into something a busy person can read in one minute.
+
+## Steps
+
+1. Read all the notes before writing anything.
+2. Write a summary of at most three sentences: what this was about and what came out of it.
+3. List the decisions that were made, one per line. If none were made, say so.
+4. List the action items as: who, what, by when. If the notes do not say who or when, write &quot;not said&quot; instead of guessing.
+5. List open questions that the notes leave unanswered.
+
+## Rules
+
+- Use only what is in the notes. Do not add facts, names or dates.
+- Keep the person&#x27;s own words for names, numbers and deadlines.
+- Plain language, short lines, no filler.
+- If the notes are too thin to summarize, say what is missing and ask for it.</code></pre></div><p><a class="btn m" href="starter/SKILL.md" download>Download this starter</a></p></li><li><h3>Put it where Claude looks</h3><p>Claude Code, for all your projects:</p><div class="code"><button class="copy" type="button">Copy</button><pre><code>~/.claude/skills/tidy-notes/SKILL.md</code></pre></div><p>Claude Code, for one project only:</p><div class="code"><button class="copy" type="button">Copy</button><pre><code>.claude/skills/tidy-notes/SKILL.md</code></pre></div><p>In the Claude app, skills are added in Settings. What is available depends on your plan, so follow Anthropic's current help page there.</p></li><li><h3>Try it</h3><p>Ask for the task in plain words without naming the skill, for example: "tidy these notes" and paste something messy. If Claude does not pick the skill up, sharpen the description: say what the skill does and when to use it.</p></li><li><h3>Grow it slowly</h3><p>When Claude gets something wrong, add one rule to the file. Keep SKILL.md short. Long reference material goes into extra files in the same folder, mentioned by name in SKILL.md, and Claude opens them only when it needs them.</p></li></ol>
+<section class="card catch"><h2>The catch</h2><ul class="plain"><li>Claude does what the file says. Vague steps give vague work.</li><li>The description decides whether the skill is used at all. Write it for the moment you will need it.</li><li>A skill can include scripts. Read a skill from someone else before you install it.</li></ul></section>
+<div class="src"><b>Where the facts come from</b><ul><li><a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills" rel="noopener">Anthropic: Equipping agents for the real world with Agent Skills</a></li><li><a href="https://code.claude.com/docs/en/skills" rel="noopener">Claude Code docs: Skills</a></li><li><a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" rel="noopener">Claude Platform docs: Agent Skills</a></li></ul></div>
+<section class="card more"><h2>Want the next one?</h2><p>Every new reel gets a free guide like this. Follow along so you don't miss it.</p>
+<div class="btns"><a class="btn p" href="https://www.instagram.com/the.kyuniverse/">Follow on Instagram</a><a class="btn s" href="https://www.youtube.com/@the.kyuniverse">Subscribe on YouTube</a><a class="btn" href="https://www.youtube.com/@the.kyuniverse/videos">Watch the long videos</a><a class="btn m" href="/chhoti-ai-lab/">All free guides</a><a class="btn" href="https://divy1454.github.io/Personal_Portfolio/">The maker's portfolio</a></div></section>
+<footer>Chhoti's Free AI Lab is a series from <a href="https://www.instagram.com/the.kyuniverse/">@the.kyuniverse</a>. Free tiers and limits change, so check the linked official pages before you rely on a number.</footer>
+</div><script src="../assets/site.js" defer></script></body></html>
